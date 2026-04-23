@@ -213,10 +213,8 @@ const BreakoutGame: React.FC = () => {
   const nextLevel = useCallback(() => {
     const nextLvl = level + 1;
     setLevel(nextLvl);
-    setActivePowerUps([]);
     paddleRef.current.width = INITIAL_PADDLE_WIDTH;
     ballsRef.current = [createBall(CANVAS_WIDTH / 2, CANVAS_HEIGHT - 40, 4 + nextLvl)];
-    itemsRef.current = [];
     initBricks(nextLvl);
     setGameState('LEVEL_CLEAR');
     gameStateRef.current = 'LEVEL_CLEAR';
