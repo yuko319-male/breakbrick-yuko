@@ -25,7 +25,6 @@ interface Brick extends GameObject {
   maxDurability: number;
   active: boolean;
   color: string;
-  item?: PowerUpType;
 }
 
 type GameState = 'START' | 'PLAYING' | 'PAUSED' | 'GAMEOVER' | 'LEVEL_CLEAR';
